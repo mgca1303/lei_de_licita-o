@@ -40,7 +40,7 @@ REGRA DE OURO (Controle Absoluto de Alucinação):
 
 ---
 
-## 📖 Miniguia de Estudo (Entrega Final)
+##  Miniguia de Estudo (Entrega Final)
 
 ### Resumos Estruturados
 Com base nos materiais analisados e nas questões da banca FGV, foram consolidados os seguintes entendimentos de alta performance:
